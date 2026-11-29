@@ -832,20 +832,20 @@ def main_principal():
         elif opcion == "2":
             eliminar_usuario()
         elif opcion == "3":
-        if iniciar_sesion():
-            menu_empleados()
-        else:
-            print("Acceso denegado. No puedes gestionar empleados.")
+            if iniciar_sesion():
+                menu_empleados()
+            else:
+                print("Acceso denegado. No puedes gestionar empleados.")
         elif opcion == "4":
-        if iniciar_sesion():
-            menu_proyectos(proyectos)
-        else:
-            print("Acceso denegado. No puedes gestionar proyectos.")
+            if iniciar_sesion():
+                menu_proyectos(proyectos)
+            else:
+                print("Acceso denegado. No puedes gestionar proyectos.")
         elif opcion == "5":
-        if iniciar_sesion():
-            menu_departamentos()
-        else:
-            print("Acceso denegado. No puedes gestionar departamentos.")
+            if iniciar_sesion():
+                menu_departamentos()
+            else:
+                print("Acceso denegado. No puedes gestionar departamentos.")
         elif opcion == "6":
             if iniciar_sesion():
                 consultar_clima()
