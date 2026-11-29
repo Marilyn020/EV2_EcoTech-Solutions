@@ -152,6 +152,27 @@ Se realizaron pruebas automáticas con respuestas
 JSON incompletas y se comprobó que el programa
 mostrara mensajes de error sin detenerse.
 
+### Caso 8: Mejora de autenticación en la Unidad 4
+
+Problema identificado:
+Las opciones de gestión de empleados, proyectos y departamentos permitían acceder sin verificar las credenciales del usuario.
+
+Recomendación de IA:
+Se utilizó ChatGPT como apoyo para revisar `main.py` y proponer una validación de inicio de sesión antes de acceder a estas funcionalidades.
+
+Decisión técnica:
+Se modificó el código existente para utilizar la función `iniciar_sesion()` antes de permitir el acceso a las opciones 3, 4 y 5.
+
+Validación realizada:
+- Se comprobaron accesos con credenciales correctas e incorrectas.
+- Se verificó que el sistema rechazara usuarios no autenticados.
+- Se ejecutaron 10 pruebas automáticas de seguridad, todas exitosas.
+- Se revisó la estructura y la integridad de SQLite.
+
+Resultado: La modificación permitió proteger las tres funcionalidades adicionales. Durante el proceso se corrigió un error de indentación y se volvió a comprobar el funcionamiento.
+
+Conclusión: La recomendación de IA no se utilizó sin revisión. Se adaptó al código existente, se corrigieron errores y se realizaron pruebas para validar la mejora.
+
 ### 3. Criterios técnicos utilizados
 
 - Coherencia con el diagrama de clases UML.
