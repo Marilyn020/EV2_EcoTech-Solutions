@@ -190,3 +190,19 @@ Archivos: Evidencia-3.0, Evidencia-3.1 y siguientes.
 Se mejoró la comprobación de datos recibidos desde las APIs del clima y de monedas.
 
 Las recomendaciones de IA fueron revisadas, aplicadas y comprobadas mediante pruebas.
+
+#### Evidencia 4: Mejora de autenticación en la Unidad 4
+
+Archivos: `Evidencia-4.0.png`, `Evidencia-4.1.png` y `Evidencia-4.2.png`.
+
+Se utilizó ChatGPT como apoyo para identificar y corregir una debilidad de seguridad: las opciones de gestión de empleados, proyectos y departamentos no solicitaban autenticación.
+
+Se modificó `main.py` para verificar las credenciales antes de permitir el acceso a estas funcionalidades.
+
+Validaciones realizadas:
+- Evidencia-4.0: Acceso denegado con credenciales incorrectas.
+- Evidencia-4.1: Inicio de sesión exitoso con credenciales correctas.
+- Evidencia-4.2: Ejecución exitosa de 10 pruebas automáticas de seguridad.
+  
+Conclusión:
+La recomendación de IA fue revisada, corregida y validada mediante pruebas antes de incorporarse a la versión final del proyecto.
